@@ -35,3 +35,17 @@
   * git branch <new-branch-name>
 * If you would like to adapt the changes in a branch, then you want to have these changes in your master branch. For this purpose you need to merge the corresponding branch to the master branch. The command line is:
   * git merge <branch-name>
+
+## Wikidata
+  
+* The most emerging feature of the wikidata is that it is an open base where all the knowledge is stored and shared. Humans and even machines are welcome to contribute. 
+* Wikidata has sister projects as Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others.
+* Technically, wikidata uses structured data.
+* Wikidata shares information via SPARQL and API's. 
+* As for the API's, we can use both get and post methods to retrieve data. 
+* In the get method you send the query (which is used to retrieve data according to your search) in the url
+<img width="1060" alt="Screen Shot 2021-10-18 at 9 46 03 AM" src="https://user-images.githubusercontent.com/62806402/137681801-bcde75a1-fc79-4d3e-8bf3-75507744979d.png">
+* In the post method you send the query in the request body
+<img width="1057" alt="image" src="https://user-images.githubusercontent.com/62806402/137682051-47722198-d509-4abc-b23d-5d52b51d4d9a.png">
+* Both api calls provide you with the data stored in wikidata and you can access them for free. 
+* Other than api's, as mentioned above SPARQL may be used to access data.
