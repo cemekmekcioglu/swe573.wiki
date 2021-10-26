@@ -92,3 +92,7 @@
 
 * A user can search other users by name or by interest areas and get a list of matching results so that the user can follow and look at the events other users create. 
 * A user can search events by name or interest areas and get a list of matching results so that user can register to an event of interest.
+
+# Classes and Functions
+
+<img width="1459" alt="image" src="https://user-images.githubusercontent.com/62806402/138883251-8ab743a9-d83b-40fc-99b1-2af2daf730d0.png">
