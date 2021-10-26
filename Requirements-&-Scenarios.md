@@ -12,9 +12,10 @@
 
 ## Event Search
 
-* In the main page a search bar appears where users type keywords for the type of events they are looking for.
-* Each event has a list of keywords which reflect the content and interest areas of the events. What the search page does, is comparing and matching the keywords given by the users with the keywords saved for the events, so that users find list events related to their search.
-* Once the search list is shown to users, a filter page is accessible through a filter icon.
+* In the main page a search bar appears where users type event names (if known) or keywords for the type of events they are looking for.
+* Each event has a list of keywords which reflect the content and interest areas of the events. What the search page does, is comparing and matching the keywords given by the users with the keywords saved for the events, so that users find list of events related to their search.
+* Events and users are listed separately under different headers on the same search page. Events list is under the Events header.
+* Once the list is shown to users, a filter page is accessible through a filter icon.
 * On the filter page, the users can filter the list with respect to the status of the event (open/completed/cancelled), the city the events take place, the instructor and the date of the event.
 * When clicked on an event listed on the search page, the event's page opens.
 
@@ -68,8 +69,8 @@
 
 ## Following Users
 
-* To find a user, the name is typed in the search bar (the same search bar as in the event search)
-* When clicked on a user on the list, the user's profile page is opened.
+* To find a user, the name or interest area is typed in the search bar (the same search bar as in the event search). Events and users are listed separately under different headers. 
+* When clicked on a user on the list under the Users header, the user's profile page is opened.
 * On the user's profile page "Follow" and "Unfollow" buttons are displayed (follow if not following, unfollow if following)
 * If follow is clicked, the user is added to the following list.
 * If unfollow is clicked, the user is removed from the following list.
@@ -80,3 +81,14 @@
 * The feed page is where the events created by the people followed are displayed.
 * The events are displayed in ascending order with respect to the event date.
 
+# Economy
+
+* The economy is based on hour credit.
+* Each user earns 5 hours credit when signed up.
+* For each hour of event the user attended, 1 hour credit is spent.
+* For each hour of event the user hosted (instructed), 1 hour credit is deposited (independent from the participant number).
+
+# Scenarios
+
+* A user can search other users by name or by interest areas and get a list of matching results so that the user can follow and look at the events other users create. 
+* A user can search events by name or interest areas and get a list of matching results so that user can register to an event of interest.
