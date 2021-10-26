@@ -1,4 +1,4 @@
-# Preliminary Requirements
+# Scope
 
 * The social platform that will satisfy the project requirements should be a website.
 * The website should enable users to:
@@ -34,6 +34,49 @@
 
 ## Profile Page
 
+* The profile page is the main page for a user to display personal information.
+* On this page, the following information can be displayed:
+  * name
+  * phone number
+  * interests
+  * credit balance (only visible to the account holder)
+  * average ratings from the events hosted
+  * past attended events
+  * upcoming registered events
 
+## Event Registration
 
+* Event registration is made on the event main page.
+* To register to an event, the user clicks on the "Register" button, so the user is added to the participant list for the event.
+* If registered to an event, instead of a register button, there is a "Cancel Registration" button. If clicked, the user is removed from the participation list.
+
+## Event Offering
+
+* Event offering is made on the profile page.
+* To offer an event, the user clicks to "Create Event" button.
+* When clicked on the create event button, a form is prompted to the user where the following fields should be filled and submitted:
+  * event name
+  * interest areas (keywords)
+  * the status (open is automatically selected and cannot be changed)
+  * instructor (the user's name is automatically written and cannot be changed)
+  * duration
+  * date
+  * address
+* If there are any empty fields on the form and the user clicks the submit button at the bottom of the form, an error is prompted indicating that none of the fields can be empty.
+* Once the format check is passed, the event is created and can be list on the search page.
+* The user is prompted a confirmation message on the screen.
+
+## Following Users
+
+* To find a user, the name is typed in the search bar (the same search bar as in the event search)
+* When clicked on a user on the list, the user's profile page is opened.
+* On the user's profile page "Follow" and "Unfollow" buttons are displayed (follow if not following, unfollow if following)
+* If follow is clicked, the user is added to the following list.
+* If unfollow is clicked, the user is removed from the following list.
+* In order to follow an account, there is no need to be followed back.
+
+## Feed Page
+
+* The feed page is where the events created by the people followed are displayed.
+* The events are displayed in ascending order with respect to the event date.
 
