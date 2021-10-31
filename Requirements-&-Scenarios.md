@@ -4,11 +4,11 @@
 * The website should enable users to:
   * sign up to the platform
   * sign in to the platform
-  * search for events
-  * visit an event page
+  * search for offerings
+  * visit an offering page
   * create a profile page
-  * register for events
-  * offer events
+  * register for offerings
+  * create offerings
   * follow/unfollow other users
   * surf on a feed page
 
@@ -29,18 +29,18 @@
   * e-mail
   * password
 
-## Event Search
+## Offering Search
 
-* In the main page a search bar appears where users type event names (if known) or keywords for the type of events they are looking for.
-* Each event has a list of keywords which reflect the content and interest areas of the events. What the search page does, is comparing and matching the keywords given by the users with the keywords saved for the events, so that users find list of events related to their search.
-* Events and users are listed separately under different headers on the same search page. Events list is under the Events header.
+* In the main page a search bar appears where users type offering names (if known) or keywords for the type of offerings they are looking for.
+* Each offering has a list of keywords which reflect the content and interest areas of the offerings. What the search page does, is comparing and matching the keywords given by the users with the keywords saved for the offerings, so that users find list of offerings related to their search.
+* Offerings and users are listed separately under different headers on the same search page. Offerings list is under the Offerings header.
 * Once the list is shown to users, a filter page is accessible through a filter icon.
-* On the filter page, the users can filter the list with respect to the status of the event (open/completed/cancelled), the city the events take place, the instructor and the date of the event.
-* When clicked on an event listed on the search page, the event's page opens.
+* On the filter page, the users can filter the list with respect to the status of the offering (open/completed/cancelled), the city the events take place, the instructor and the date of the offering.
+* When clicked on an offering listed on the search page, the event's page opens.
 
-## Event Page
+## Offering Page
 
-* The event page is the main page of the event.
+* The offering page is the main page of the event.
 * On this page, the following information is shown to the user:
   * name
   * interest areas (keywords)
@@ -64,18 +64,18 @@
   * past attended events
   * upcoming registered events
 
-## Event Registration
+## Offering Registration
 
-* Event registration is made on the event main page.
-* To register to an event, the user clicks on the "Register" button, so the user is added to the participant list for the event.
-* If registered to an event, instead of a register button, there is a "Cancel Registration" button. If clicked, the user is removed from the participation list.
+* Offering registration is made on the Offering main page.
+* To register to an Offering, the user clicks on the "Register" button, so the user is added to the participant list for the Offering.
+* If registered to an Offering, instead of a register button, there is a "Cancel Registration" button. If clicked, the user is removed from the participation list.
 
-## Event Offering
+## Creating Offering
 
-* Event offering is made on the profile page.
-* To offer an event, the user clicks to "Create Event" button.
-* When clicked on the create event button, a form is prompted to the user where the following fields should be filled and submitted:
-  * event name
+* Creating offering is made on the profile page.
+* To create an offer, the user clicks to "Create Offering" button.
+* When clicked on the create offering button, a form is prompted to the user where the following fields should be filled and submitted:
+  * offering name
   * interest areas (keywords)
   * the status (open is automatically selected and cannot be changed)
   * instructor (the user's name is automatically written and cannot be changed)
