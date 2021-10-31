@@ -21,6 +21,7 @@
   * interests (what are you good at, what do you want to learn/do? What you can offer?)
   * location (city, optional)
   * picture (optional)
+  * phone number (optional)
 
 ## Signing In
 
