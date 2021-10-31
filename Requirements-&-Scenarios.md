@@ -2,6 +2,8 @@
 
 * The social platform that will satisfy the project requirements should be a website.
 * The website should enable users to:
+  * sign up to the platform
+  * sign in to the platform
   * search for events
   * visit an event page
   * create a profile page
@@ -9,6 +11,22 @@
   * offer events
   * follow/unfollow other users
   * surf on a feed page
+
+## Signing Up
+
+* A user can sign up for the platform by entering following information:
+  * e-mail address
+  * password
+  * name, surname
+  * interests (what are you good at, what do you want to learn/do? What you can offer?)
+  * location (city, optional)
+  * picture (optional)
+
+## Signing In
+
+* A user (if already signed up) can sign in with following information:
+  * e-mail
+  * password
 
 ## Event Search
 
