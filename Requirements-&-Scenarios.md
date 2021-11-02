@@ -4,11 +4,11 @@
   * e-mail address
   * password
   * name, surname
-  * interests (what are you good at, what do you want to learn/do? What you can offer?)
+  * interests (what do you want to learn/do? What you can offer?)
   * location (city, optional)
   * picture (optional)
   * phone number (optional)
-  * about
+  * about (what are you good at? What do you do? What is your occupation?)
 
 * A user (if already signed up) can sign in with following information:
   * e-mail
