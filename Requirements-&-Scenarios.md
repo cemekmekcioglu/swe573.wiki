@@ -15,10 +15,109 @@
 
 ## Search
 
+* A user searches for offerings with keywords reflecting the interest area of the desired offerings.
+* A user searches for other users with keywords for interest areas and/or name, surname.
+* A user searches for events with keywords for interest areas and/or event name.
+* A user filters the search results according to following criteria:
+  * status of the offering/event (open/completed/cancelled)
+  * the city offerings/events take place
+  * instructor of the offering
+  * date of the offering
+
 ## Offering
+
+* A user displays offering details with following information:
+  * name
+  * interest areas (keywords)
+  * the status (open/completed/cancelled)
+  * instructor
+  * list and number of participants
+  * duration
+  * date
+  * address
+  * average rating (only if the event is completed)
+* A user sends a request to register for an offering to the instructor. 
+* The instructor sees the profile of the users who sent a request to register to offering.
+* The instructor approves the user's request to register for the offering.
+* The instructor denies the user's request to register for the offering (may be due to capacity of the offering or other reasons).
+* The user sees if the instructor approved or denied the request.
+* The user withdraws the request even if it has been approved.
+* An instructor creates an offering with following information:
+  * offering name
+  * interest areas (keywords)
+  * the status (open is automatically selected and cannot be changed)
+  * instructor (the user's name is automatically written and cannot be changed)
+  * duration
+  * date
+  * address
+* An instructor cancels the offering until the end of the offering session. 
+* If the offering is not cancelled and the user hasn't withdrawn, then the offering is accepted to have taken place.
+* Offerings are rated only by the users who participated.
 
 ## Recommendation
 
+* A user recommends a certain offering to take place.
+* When recommending an offering, a user specifies the content of the offering.
+* All users access the recommendations.
+* A user can see who recommended an offering so that they can communicate for further details if necessary.
+
+## Events
+
+* Events differ from offerings.
+* Events do not require any credits to join.
+* Events do not have instructors and hence nobody collects coins for creating an event.
+* An event is created by any user with following information: 
+  * event name
+  * interest areas (keywords)
+  * the status (open is automatically selected and cannot be changed)
+  * duration
+  * date
+  * address
+  * recommended capacity
+  * number of registered users
+* A user registers for an event without any approval needed.
+* A user withdraws from an event.
+* A user who created the event cancels it until the end of the event session.
+* Events are rated only by the users who participated.
+
 ## Profile
 
+* Information acquired when signing up is used in the profile.
+* A profile of a user has following information:
+  * name (given name & surname)
+  * e-mail
+  * phone number
+  * interests
+  * credit balance (only visible to the account holder)
+  * average ratings from the offerings hosted
+  * past attended offerings/events
+  * upcoming registered offerings/events
+* A user is not allowed to edit the following profile information:
+  * credit balance (only visible to the account holder)
+  * average ratings from the offerings hosted
+  * past attended offerings/events
+  * upcoming registered offerings/events (only if the user withdraws from the offering/event)
+* A user can open other users profile and follow/unfollow them.
+* To follow users it is not required to have them follow you back.
+* To follow users there are no additional confirmation mechanism.
+
 ## Browse
+
+* The offerings/events created by the people followed are displayed along with following information:
+  * name
+  * content (interest keywords)
+  * date
+  * venue
+  * pictures (optional)
+  * rating (if available)
+* The offerings/events are displayed in ascending order with respect to the offering/event date.
+
+## Economy
+
+* The economy is based on hour credit.
+* Each user earns 5 hours credit when signed up.
+* For each hour of offering the user attended, 1 hour credit is spent.
+* For each hour of offering the user hosted (instructed), 1 hour credit is deposited (independent from the participant number).
+
+## Concrete Scenarios
+
