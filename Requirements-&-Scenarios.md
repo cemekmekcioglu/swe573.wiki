@@ -121,3 +121,5 @@
 
 ## Concrete Scenarios
 
+* Ahmet loves to play tennis and has been looking for activities to train and develop his skills. He searched for offerings in the platform but no matching results appeared. So, he made a recommendation and waits for a user to show up and create a related offering as an instructor.
+* Arda is born and raised in Paris and was a chef in a famous French restaurant. This year he moved to Istanbul and decided to give the recipe and show how to cook his famous steak to other interested users. So, he created an offering of 3 hours with the name "Paris Steak" and waits for others to join.
