@@ -8,6 +8,7 @@
   * location (city, optional)
   * picture (optional)
   * phone number (optional)
+  * about
 
 * A user (if already signed up) can sign in with following information:
   * e-mail
@@ -88,6 +89,7 @@
   * e-mail
   * phone number
   * interests
+  * about
   * credit balance (only visible to the account holder)
   * average ratings from the offerings hosted
   * past attended offerings/events
@@ -122,6 +124,7 @@
 ## Concrete Scenarios
 
 ### Scenario 1
+
 * Kaan loves to play tennis and has been looking for activities to train and develop his skills.
 * He was browsing in internet to find social platforms where he can engage in tennis activities with other players.
 * He came across our platform and wanted to give it a shot.
@@ -129,9 +132,10 @@
   * e-mail address: kaan@abc.com
   * password: 123456
   * name, surname: Kaan Kaya
-  * interests: Tennis, Sports, Outdoor Activities
+  * interests: Tennis, Sports, Outdoor Activities, Guitar
   * location: Istanbul
   * phone number: (111) 111 11 11
+  * about: I am 30 years old and I am a master's student in Software Engineering at Bogazici University. I am very good at playing Guitar and I am the Guitarist of the band called "Talentist".
 * On the search page, he types the keyword "Tennis" and makes a search.
 * He sees the following headers: 
   * Offerings
@@ -144,4 +148,20 @@
 * Although there are no matching results, he still wanted to participate a tennis offering in Istanbul. So, he made a recommendation with the city Istanbul and content "Tennis" and waits for a user to show up and create a related offering as an instructor.
 
 ### Scenario 2
-* Arda is born and raised in Paris and was a chef in a famous French restaurant. This year he moved to Istanbul and decided to give the recipe and show how to cook his famous steak to other interested users. So, he created an offering of 3 hours with the name "Paris Steak" and waits for others to join.
+
+* Arda is born and raised in Paris and was a chef in a famous French restaurant. 
+* This year he moved to Istanbul and started working at Eataly as a chef.
+* He already has an account at our platform.
+* He signs in with following information:
+  * e-mail
+  * password
+* He opens his profile page and clicks the button "Create Offering".
+* A form appears and he fills in the form with following information:
+  * offering name: Cooking Paris Steak
+  * interest areas: cooking, culinary arts, steak, French steak, food, French food, chef, dinner, meat
+  * the status (open is automatically selected and cannot be changed)
+  * instructor (the user's name is automatically written and cannot be changed)
+  * duration: 3 hours
+  * date: 13/12/2021, 01:00 PM
+  * address: online (link will be shared later)
+* After creating the offering now he waits for others to send request to join the offering. 
