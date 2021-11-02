@@ -57,7 +57,7 @@
 ## Recommendation
 
 * A user recommends a certain offering to take place.
-* When recommending an offering, a user specifies the content of the offering.
+* When recommending an offering, a user specifies the content and venue (city) of the offering.
 * All users access the recommendations.
 * A user can see who recommended an offering so that they can communicate for further details if necessary.
 
@@ -121,5 +121,27 @@
 
 ## Concrete Scenarios
 
-* Ahmet loves to play tennis and has been looking for activities to train and develop his skills. He searched for offerings in the platform but no matching results appeared. So, he made a recommendation and waits for a user to show up and create a related offering as an instructor.
+### Scenario 1
+* Kaan loves to play tennis and has been looking for activities to train and develop his skills.
+* He was browsing in internet to find social platforms where he can engage in tennis activities with other players.
+* He came across our platform and wanted to give it a shot.
+* Firstly, he signs up to the platform by filling in a form with following information:
+  * e-mail address: kaan@abc.com
+  * password: 123456
+  * name, surname: Kaan Kaya
+  * interests: Tennis, Sports, Outdoor Activities
+  * location: Istanbul
+  * phone number: (111) 111 11 11
+* On the search page, he types the keyword "Tennis" and makes a search.
+* He sees the following headers: 
+  * Offerings
+  * Events
+  * Users
+* He sees bunch of tennis offerings but hasn't seen any taking place in Istanbul.
+* Then he decided to filter the search results and opened the filter page. 
+* On the filter page, in the city area, he picks Istanbul and submits his search.
+* After he filtered the results, he saw that no matching results appeared.
+* Although there are no matching results, he still wanted to participate a tennis offering in Istanbul. So, he made a recommendation with the city Istanbul and content "Tennis" and waits for a user to show up and create a related offering as an instructor.
+
+### Scenario 2
 * Arda is born and raised in Paris and was a chef in a famous French restaurant. This year he moved to Istanbul and decided to give the recipe and show how to cook his famous steak to other interested users. So, he created an offering of 3 hours with the name "Paris Steak" and waits for others to join.
