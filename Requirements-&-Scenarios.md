@@ -80,6 +80,7 @@
 * A user withdraws from an event.
 * A user who created the event cancels it until the end of the event session.
 * Events are rated only by the users who participated.
+* No registrations more than the capacity can be made
 
 ## Profile
 
@@ -138,7 +139,7 @@
 
 ## Classes and Functions
 
-<img width="1459" alt="image" src="https://user-images.githubusercontent.com/62806402/138883251-8ab743a9-d83b-40fc-99b1-2af2daf730d0.png">
+<img width="1434" alt="image" src="https://user-images.githubusercontent.com/62806402/140529334-1c66df77-2576-4f5e-82de-7399576dccaa.png">
 
 ## Concrete Scenarios
 
