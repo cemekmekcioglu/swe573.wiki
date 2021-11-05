@@ -136,6 +136,8 @@
 * Each user earns 5 hours credit when signed up.
 * For each hour of offering the user attended, 1 hour credit is spent.
 * For each hour of offering the user hosted (instructed), 1 hour credit is deposited (independent from the participant number).
+* The credits that will be required for the upcoming offerings will be withdrawn from the user's balance on the registration. Once the registration is cancelled it will be deposited back to the account. So, the user will not be able to register events that will require more credits than the user has.
+* The credits that will be added to the user's balance for the upcoming hosted offerings will be deposited to the user's balance once the offering is completed. 
 
 ## Classes and Functions
 
