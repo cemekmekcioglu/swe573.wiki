@@ -136,6 +136,10 @@
 * For each hour of offering the user attended, 1 hour credit is spent.
 * For each hour of offering the user hosted (instructed), 1 hour credit is deposited (independent from the participant number).
 
+## Classes and Functions
+
+<img width="1459" alt="image" src="https://user-images.githubusercontent.com/62806402/138883251-8ab743a9-d83b-40fc-99b1-2af2daf730d0.png">
+
 ## Concrete Scenarios
 
 ### Scenario 1
