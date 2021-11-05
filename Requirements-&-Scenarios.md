@@ -165,3 +165,11 @@
   * date: 13/12/2021, 01:00 PM
   * address: online (link will be shared later)
 * After creating the offering now he waits for others to send request to join the offering. 
+
+## Sketches
+
+![sign up](https://user-images.githubusercontent.com/62806402/140525824-fbe2b116-3dd8-40c3-b248-c2fdbf35505b.png)
+![search](https://user-images.githubusercontent.com/62806402/140525851-9646600b-abeb-4ccb-b73a-0f46b3b1ddd3.png)
+![recommendation](https://user-images.githubusercontent.com/62806402/140525873-41cb32f7-c820-4633-9791-41dd38851218.png)
+![create event](https://user-images.githubusercontent.com/62806402/140525885-8f00c223-36bc-4c1e-bb50-e9e176c68c36.png)
+
