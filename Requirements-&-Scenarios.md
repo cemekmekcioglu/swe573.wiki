@@ -114,6 +114,21 @@
   * rating (if available)
 * The offerings/events are displayed in ascending order with respect to the offering/event date.
 
+## Interests
+
+* As a user types an interest, the system make recommendations based on previously saved interests.
+* The user selects interests among the recommendations.
+* A user creates a new interest area and adds it to his/her interest list.
+* Once a user creates a new interest, the system adds this interest to the interest pool.
+* Once an interest is added to the pool, it is recommended in the next interest typings along with other interest areas.
+
+## Inappropriate Content Complaints
+
+* If a user encounters a content (offering, event, profile), the user complains about this content by sending out following information:
+  * Name (offering, event, profile)
+  * About (where inappropriate content is explained)
+* The inappropriate content is reviewed by the editors of the platform and is removed if necessary.
+
 ## Economy
 
 * The economy is based on hour credit.
