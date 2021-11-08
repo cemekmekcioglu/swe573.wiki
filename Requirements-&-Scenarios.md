@@ -143,6 +143,12 @@
 
 <img width="1434" alt="image" src="https://user-images.githubusercontent.com/62806402/140529334-1c66df77-2576-4f5e-82de-7399576dccaa.png">
 
+## Sequence Diagrams
+
+<img width="746" alt="Screen Shot 2021-11-08 at 6 02 21 PM" src="https://user-images.githubusercontent.com/62806402/140765752-45273bfc-a24f-48ac-89d6-f5d82336b391.png">
+<img width="746" alt="Screen Shot 2021-11-08 at 6 01 18 PM" src="https://user-images.githubusercontent.com/62806402/140766060-d2bd5f63-b76a-4a0b-8774-d7b54c91ea10.png">
+<img width="746" alt="Screen Shot 2021-11-08 at 6 01 10 PM" src="https://user-images.githubusercontent.com/62806402/140766166-9afe8db8-62a2-4982-abcf-4327a17916ea.png">
+
 ## Concrete Scenarios
 
 ### Scenario 1
